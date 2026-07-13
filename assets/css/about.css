@@ -1,0 +1,66 @@
+/* ---- About page ---- */
+
+.about-hero {
+  padding-block: var(--space-5) var(--space-4);
+  text-align: center;
+}
+.about-hero .eyebrow { justify-content: center; display: flex; margin-bottom: var(--space-2); }
+.about-hero h1 { max-width: 18ch; margin-inline: auto; }
+.about-hero p { max-width: 56ch; margin-inline: auto; font-size: var(--step-1); }
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+.value-card {
+  padding: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-paper-raised);
+}
+.value-card .axis-dial { width: 40px; height: 40px; color: var(--color-teal-deep); margin-bottom: var(--space-2); }
+.value-card h3 { font-size: var(--step-1); }
+
+.story-block {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--space-5);
+  align-items: center;
+}
+.story-visual {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff 0%, var(--color-paper) 45%, #e9e5d8 100%);
+  border: 1px solid var(--color-line);
+  display: flex; align-items: center; justify-content: center;
+}
+.story-visual .axis-dial { width: 72%; height: 72%; color: var(--color-teal-deep); }
+.story-copy .stat-list { display: flex; gap: var(--space-4); margin-top: var(--space-3); flex-wrap: wrap; }
+.story-copy .stat-list strong { display: block; font-family: var(--font-display); font-size: var(--step-2); }
+.story-copy .stat-list span { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--color-ink-soft); }
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+}
+.team-card { text-align: center; }
+.team-card .avatar {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(155deg, #efece3, #e2ddce);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-teal-deep);
+  margin-bottom: var(--space-2);
+}
+.team-card .avatar .axis-dial { width: 48%; height: 48%; }
+.team-card h3 { font-size: var(--step-0); margin-bottom: 0.1em; }
+.team-card .role { font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-ink-soft); text-transform: uppercase; letter-spacing: 0.04em; }
+
+@media (max-width: 960px) {
+  .story-block { grid-template-columns: 1fr; }
+  .story-visual { max-width: 280px; margin-inline: auto; }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+  .team-grid { grid-template-columns: 1fr 1fr; }
+}

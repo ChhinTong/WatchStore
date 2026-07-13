@@ -1,0 +1,89 @@
+/* ---- Category page ---- */
+
+.category-header {
+  padding-block: var(--space-4) var(--space-3);
+  border-bottom: 1px solid var(--color-line);
+}
+.breadcrumb {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-soft);
+  margin-bottom: var(--space-2);
+}
+.breadcrumb a:hover { color: var(--color-teal); }
+.category-header .cat-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+.result-count { font-family: var(--font-mono); font-size: var(--step--1); color: var(--color-ink-soft); }
+
+.category-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: var(--space-4);
+  padding-block: var(--space-4);
+}
+
+.filters {
+  align-self: start;
+  position: sticky;
+  top: 96px;
+  background: var(--color-paper-raised);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+.filters h4 {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+.filter-group { margin-bottom: var(--space-3); padding-bottom: var(--space-3); border-bottom: 1px solid var(--color-line); }
+.filter-group:last-of-type { border-bottom: none; }
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  font-size: var(--step--1);
+  margin-bottom: 0.6em;
+  cursor: pointer;
+}
+.filter-option input { width: auto; accent-color: var(--color-teal); }
+.range-row {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-ink-soft);
+  margin-top: 0.4em;
+}
+.filters input[type="range"] { width: 100%; accent-color: var(--color-amber); }
+.filters-reset {
+  width: 100%;
+  background: none;
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.6em;
+  font-size: var(--step--1);
+  color: var(--color-ink-soft);
+  transition: border-color .2s var(--ease), color .2s var(--ease);
+}
+.filters-reset:hover { border-color: var(--color-ink); color: var(--color-ink); }
+
+.sort-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--space-2);
+}
+.sort-row select { width: auto; padding: 0.6em 1em; border: 1px solid var(--color-line-strong); border-radius: var(--radius-sm); background: var(--color-paper-raised); }
+
+@media (max-width: 900px) {
+  .category-layout { grid-template-columns: 1fr; }
+  .filters { position: static; }
+}

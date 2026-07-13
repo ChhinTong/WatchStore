@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optical Frames — Meridian watch</title>
+<meta name="description" content="Browse Meridian's optical frame collection, filterable by price and rating.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/category.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg width="30" height="30" viewBox="0 0 100 100" fill="none" aria-hidden="true"><circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="8" fill="var(--color-amber)"/><line x1="50" y1="4" x2="50" y2="18" stroke="currentColor" stroke-width="3"/></svg>
+      MERIDIAN<small>Watch Co.</small>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="category.html" aria-current="page">Shop</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">Log in</a>
+        <a href="category.html" class="btn btn-primary">Shop frames</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="category-header container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / <span>Optical</span></p>
+    <div class="cat-title-row">
+      <div>
+        <h1>Optical frames</h1>
+        <p>Everyday prescription frames, fit to your actual axis measurements.</p>
+      </div>
+      <span class="result-count">86 results</span>
+    </div>
+  </div>
+
+  <div class="container category-layout">
+
+    <aside class="filters" aria-label="Product filters">
+      <h4>Filter</h4>
+
+      <div class="filter-group">
+        <h4 style="margin-bottom:.8em;">Price</h4>
+        <input type="range" min="80" max="350" value="350" data-price-range>
+        <div class="range-row">
+          <span>$80</span>
+          <span data-price-output>$350</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h4 style="margin-bottom:.8em;">Rating</h4>
+        <label class="filter-option"><input type="checkbox"> &#9733;&#9733;&#9733;&#9733;&#9733; &amp; up</label>
+        <label class="filter-option"><input type="checkbox"> &#9733;&#9733;&#9733;&#9733; &amp; up</label>
+        <label class="filter-option"><input type="checkbox"> &#9733;&#9733;&#9733; &amp; up</label>
+      </div>
+
+      <div class="filter-group">
+        <h4 style="margin-bottom:.8em;">Frame shape</h4>
+        <label class="filter-option"><input type="checkbox"> Round</label>
+        <label class="filter-option"><input type="checkbox"> Square</label>
+        <label class="filter-option"><input type="checkbox"> Cat-eye</label>
+        <label class="filter-option"><input type="checkbox"> Aviator</label>
+      </div>
+
+      <div class="filter-group">
+        <h4 style="margin-bottom:.8em;">Material</h4>
+        <label class="filter-option"><input type="checkbox"> Acetate</label>
+        <label class="filter-option"><input type="checkbox"> Titanium</label>
+        <label class="filter-option"><input type="checkbox"> Recycled steel</label>
+      </div>
+
+      <button class="filters-reset" type="button" data-filters-reset>Reset filters</button>
+    </aside>
+
+    <div>
+      <div class="sort-row">
+        <label for="sort-select" class="visually-hidden">Sort by</label>
+        <select id="sort-select" data-sort-select>
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to high</option>
+          <option value="price-desc">Price: High to low</option>
+          <option value="rating">Highest rated</option>
+        </select>
+      </div>
+
+      <div class="product-grid" data-product-grid>
+
+        <!-- Product 1 -->
+        <a class="card product-card" href="product.html" data-price="185" data-rating="4.8">
+          <div class="thumb">
+            <span class="badge">New</span>
+            <img src="assets/images/ab.jpg" alt="Solstice Round Frames Front View" loading="lazy">
+          </div>
+          <div class="body"><h3>Solstice Round</h3><div class="meta"><span class="price">$185</span><span class="rating">&#9733; 4.8</span></div></div>
+        </a>
+
+        <!-- Product 2 -->
+        <a class="card product-card" href="product.html" data-price="210" data-rating="4.9">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/52/5a/80/525a80bdb03baaf7a098e80531350dee.jpg" alt="Vantage Square Frames Front View" loading="lazy">
+          </div>
+          <div class="body"><h3>Vantage Square</h3><div class="meta"><span class="price">$210</span><span class="rating">&#9733; 4.9</span></div></div>
+        </a>
+
+        <!-- Product 3 -->
+        <a class="card product-card" href="product.html" data-price="225" data-rating="4.7">
+          <div class="thumb">
+            <span class="badge">Best seller</span>
+            <img src="https://i.pinimg.com/736x/61/d7/88/61d788ff7cc7253a3f3656acce5ebbf7.jpg" alt="Meridian Aviator Frames Front View" loading="lazy">
+          </div>
+          <div class="body"><h3>Meridian Aviator</h3><div class="meta"><span class="price">$225</span><span class="rating">&#9733; 4.7</span></div></div>
+        </a>
+
+        <!-- Product 4 -->
+        <a class="card product-card" href="product.html" data-price="198" data-rating="4.6">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/65/01/41/6501415bcba7243ac68e25c583ad2857.jpg" alt="Drift Cat-Eye Frames Front View" loading="lazy">
+          </div>
+          <div class="body"><h3>Drift Cat-Eye</h3><div class="meta"><span class="price">$198</span><span class="rating">&#9733; 4.6</span></div></div>
+        </a>
+
+        <!-- Product 5 -->
+        <a class="card product-card" href="product.html" data-price="150" data-rating="4.4">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/0a/75/83/0a7583ccc169e9aac937113b906d4cb1.jpg" alt="Harbor Oval Frames Front View" loading="lazy">
+          </div>
+          <div class="body"><h3>Harbor Oval</h3><div class="meta"><span class="price">$150</span><span class="rating">&#9733; 4.4</span></div></div>
+        </a>
+
+        <!-- Product 6 -->
+        <a class="card product-card" href="product.html" data-price="240" data-rating="4.9">
+          <div class="thumb">
+            <span class="badge">Titanium</span>
+            <img src="https://i.pinimg.com/736x/1b/e0/34/1be034dc0c9d1f3d746ce559c83c4c12.jpg" alt="Compass Rimless Frames Front View" loading="lazy">
+          </div>
+          <div class="body"><h3>Compass Rimless</h3><div class="meta"><span class="price">$240</span><span class="rating">&#9733; 4.9</span></div></div>
+        </a>
+
+        <!-- Product 7 -->
+        <a class="card product-card" href="product.html" data-price="165" data-rating="4.3">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/1b/e0/34/1be034dc0c9d1f3d746ce559c83c4c12.jpg" alt="Field Rectangle Frames Front View" loading="lazy">
+          </div>
+          <div class="body"><h3>Field Rectangle</h3><div class="meta"><span class="price">$165</span><span class="rating">&#9733; 4.3</span></div></div>
+        </a>
+
+        <!-- Product 8 -->
+        <a class="card product-card" href="product.html" data-price="205" data-rating="4.5">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/736x/76/21/a6/7621a601a2d9bedc5f048976fbb0b8cc.jpg" alt="Latitude Hexagon Frames Front View" loading="lazy">
+          </div>
+          <div class="body"><h3>Latitude Hexagon</h3><div class="meta"><span class="price">$205</span><span class="rating">&#9733; 4.5</span></div></div>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:var(--color-paper);margin-bottom:.6em;">
+          <svg width="26" height="26" viewBox="0 0 100 100" fill="none" aria-hidden="true"><circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="8" fill="var(--color-amber)"/></svg>
+          MERIDIAN
+        </div>
+        <p>Precision eyewear engineered around your real prescription axis and face geometry.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="category.html">Omega</a></li>
+          <li><a href="category.html">Rolex</a></li>
+          <li><a href="category.html">Zinvo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Account</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Fit guide</a></li>
+          <li><a href="contact.html">Returns</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Meridian Optical Co.</span>
+      <span>Designed for clarity, at every angle.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

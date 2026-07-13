@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — Meridian Optical</title>
+<meta name="description" content="Log in to your Meridian Optical account.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg width="30" height="30" viewBox="0 0 100 100" fill="none" aria-hidden="true"><circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="8" fill="var(--color-amber)"/><line x1="50" y1="4" x2="50" y2="18" stroke="currentColor" stroke-width="3"/></svg>
+      MERIDIAN<small>Optical Co.</small>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="category.html">Shop</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">Log in</a>
+        <a href="category.html" class="btn btn-primary">Shop frames</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="auth-shell">
+    <div class="auth-card">
+      <svg class="axis-dial" viewBox="0 0 100 100" fill="none" aria-hidden="true"><circle cx="50" cy="50" r="46" stroke="currentColor"/><line class="dial-needle" x1="50" y1="50" x2="50" y2="12"/><circle cx="50" cy="50" r="3.5" fill="var(--color-amber)"/></svg>
+      <h1>Welcome back</h1>
+      <p class="sub">Log in to manage your fittings, orders, and prescriptions.</p>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" name="email" autocomplete="email" required>
+          <span class="error-msg">Enter a valid email address.</span>
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" name="password" autocomplete="current-password" required>
+          <span class="error-msg">Password must be at least 8 characters.</span>
+        </div>
+
+        <div class="auth-row-between">
+          <label class="checkbox-row">
+            <input type="checkbox" id="remember-me" name="remember">
+            <label for="remember-me" style="font-weight:400;margin:0;">Remember me</label>
+          </label>
+          <a href="contact.html">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+      </form>
+
+      <div class="auth-divider">or</div>
+      <button type="button" class="btn btn-outline btn-block" onclick="alert('Single sign-on is not configured in this demo.')">Continue with SSO</button>
+
+      <p class="auth-footer-note">New to Meridian? <a href="contact.html">Book a fitting to create an account</a>.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:var(--color-paper);margin-bottom:.6em;">
+          <svg width="26" height="26" viewBox="0 0 100 100" fill="none" aria-hidden="true"><circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="8" fill="var(--color-amber)"/></svg>
+          MERIDIAN
+        </div>
+        <p>Precision eyewear engineered around your real prescription axis and face geometry.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="category.html">Omega</a></li>
+          <li><a href="category.html">Rolex</a></li>
+          <li><a href="category.html">Zinvo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Account</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Fit guide</a></li>
+          <li><a href="contact.html">Returns</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Meridian Optical Co.</span>
+      <span>Designed for clarity, at every angle.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/validation.js"></script>
+</body>
+</html>
